@@ -8,6 +8,7 @@ WALLPAPER_DIR="$HOME/Images/Wallpapers"
 PACKAGES=(
   hyprland
   quickshell
+  fish
   hypridle
   mpvpaper
 )
@@ -80,7 +81,7 @@ BACKUP_DIR="$CONFIG_DIR/dotfiles-backup/$(date +%Y%m%d-%H%M%S)"
 
 mkdir -p "$CONFIG_DIR"
 
-for config in hypr quickshell; do
+for config in hypr quickshell fish; do
   if [[ -d "$CONFIG_DIR/$config" ]]; then
     mkdir -p "$BACKUP_DIR"
     mv "$CONFIG_DIR/$config" "$BACKUP_DIR/$config"
